@@ -56,6 +56,64 @@ Built by Karo Zieminski — subscribe at [karozieminski.substack.com](https://ka
 - [The Obscure and Iconic Design Websites That Make Me Want to Make Beautiful Things as a Builder](https://karozieminski.substack.com/p/iconic-and-niche-design-inspiration-bookmarks)
 
 
+### Free product design skills for ChatGPT Work
+
+#### Frame the problem
+
+- [Frame the Product Opportunity](https://karozieminski.substack.com/p/frame-product-opportunity-skill-chatgpt-work) · Frame a product opportunity with ChatGPT Work. Turn a feature pitch and evidence into a scoped problem statement, gaps, and the cheapest useful next check.
+- [Map the Journey Across Channels](https://karozieminski.substack.com/p/customer-journey-map-chatgpt-work) · Map a customer journey with ChatGPT Work. Trace a reader's actions across channels, agent handoffs, friction, and evidence gaps in a usable journey map.
+- [Choose HEART Metrics for a Product Change](https://karozieminski.substack.com/p/heart-metrics-chatgpt-work-skill) · Plan HEART metrics in ChatGPT Work for a product change. Define eligible cohorts, events, denominators, and guardrails in a measurement plan you can inspect.
+
+#### Choose a direction
+
+- [Write Principles That Resolve Design Tradeoffs](https://karozieminski.substack.com/p/product-design-principles-chatgpt-work-skill) · Write product design principles with ChatGPT Work. Turn recurring tradeoffs into decision rules with boundaries and test each against a real design choice.
+- [Compare Competing Design Directions](https://karozieminski.substack.com/p/compare-competing-design-directions-skill-chatgpt-work) · Compare design directions in ChatGPT Work. Build an options matrix with hard constraints, evidence gaps, drawbacks, and a condition that changes the choice.
+- [Explain Why a Design Was Chosen](https://karozieminski.substack.com/p/design-rationale-chatgpt-work-skill) · Write a design rationale in ChatGPT Work. Explain the chosen behavior, evidence, strongest alternative, accepted cost, and when to revisit the decision.
+- [Trace the History of Design Decisions](https://karozieminski.substack.com/p/design-decision-log-chatgpt-work-skill) · Build a design decision log in ChatGPT Work. Record dates, scope, status, sources, and replacements while keeping proposals separate from approved choices.
+
+#### Define the interface
+
+- [Turn a Design System into Build Rules](https://karozieminski.substack.com/p/design-system-build-rules-chatgpt-work-skill) · Turn a design system into build rules with ChatGPT Work. Trace tokens, component variants, states, and exceptions to sources in a rule file builders can use.
+- [Give a Design Agent Product Context](https://karozieminski.substack.com/p/product-context-for-ai-design-chatgpt-work-skill) · Turn briefs, research and current product behavior into a source-linked design context file in ChatGPT Work, with implications and open questions.
+- [Map Task Branches and Recovery](https://karozieminski.substack.com/p/map-user-task-branches-and-recovery-chatgpt-work-skill) · Build a user flow map in ChatGPT Work that traces permissions, decisions and failure recovery from each entry point to a meaningful outcome.
+- [Write the Words on the Screen](https://karozieminski.substack.com/p/write-ux-microcopy-for-ui-states-chatgpt-work-skill) · Draft ready-to-use UX microcopy in ChatGPT Work for controls, instructions, errors and confirmations, with triggers and integration notes.
+- [Specify What Happens in Each UI State](https://karozieminski.substack.com/p/specify-interface-states-and-recovery-chatgpt-work-skill) · Specify a UI state matrix in ChatGPT Work with entry triggers, visible feedback, available actions, retained data and recovery behavior.
+
+#### Plan and check a prototype
+
+- [Choose the Smallest Prototype Worth Testing](https://karozieminski.substack.com/p/scope-a-testable-product-prototype-chatgpt-work-skill) · Create a prototype testing brief in ChatGPT Work that ties one product decision to a realistic task, minimum fidelity and interpretable evidence.
+- [Plan the Interactive Prototype Build](https://karozieminski.substack.com/p/plan-an-interactive-prototype-build-chatgpt-work-skill) · Convert a scoped experiment into a ChatGPT Work prototype build plan with ordered interactions, fixture data, reset behavior and a smoke test.
+- [Check the Prototype Before Sharing](https://karozieminski.substack.com/p/chatgpt-skill-check-prototype-readiness-before-sharing) · Use a prototype QA checklist in ChatGPT Work to check reviewer access, the critical task, and reset behavior. Get blockers and review instructions.
+
+#### Review design quality
+
+- [Define What Ready Means at Each Design Stage](https://karozieminski.substack.com/p/chatgpt-skill-define-design-acceptance-criteria) · Set a stage-specific design quality bar in ChatGPT Work with reproducible checks, required evidence, blocking conditions and accountable reviewers.
+- [Review Your Own Design Before Critique](https://karozieminski.substack.com/p/chatgpt-skill-review-your-own-design) · Use ChatGPT Work to review a design draft against the user task. Get a prioritized revision queue, evidence for each change, and details worth keeping.
+- [Find and Retest Accessibility Barriers](https://karozieminski.substack.com/p/chatgpt-skill-audit-interface-accessibility) · Audit web screens or flows in ChatGPT Work against WCAG 2.2. Get scoped findings with criterion references, fixes, evidence gaps, and manual retest steps.
+- [Find the Parts Any Brand Could Ship](https://karozieminski.substack.com/p/chatgpt-skill-find-generic-design-patterns) · Find interchangeable design choices with ChatGPT Work. Get a diagnosis of weak sections and product-specific alternatives grounded in real content.
+
+#### Run critiques and user research
+
+- [Give the Design Critique One Question](https://karozieminski.substack.com/p/chatgpt-skill-focus-a-design-critique-session) · Bring one open question to a design critique with ChatGPT Work. Leave with a concise pre-read, timed agenda, and prompts tied to the user task.
+- [Turn Critique Comments into Work Items](https://karozieminski.substack.com/p/chatgpt-skill-turn-critique-comments) · Turn design critique notes into traceable tasks in ChatGPT Work, with acceptance checks, open investigations, and decisions that still need an owner.
+- [Write Tasks That Reveal Usability Problems](https://karozieminski.substack.com/p/chatgpt-skill-write-neutral-usability-test-tasks) · Write neutral usability test tasks in ChatGPT Work. Build a moderator guide with observable outcomes, follow-up probes, and a record of participant help.
+- [Make Research Sessions Accessible](https://karozieminski.substack.com/p/chatgpt-skill-adapt-accessible-research-sessions) · Plan usability testing with disabled participants in ChatGPT Work. Adapt materials and setup to access preferences while preserving the research question.
+- [Turn Session Observations into Findings](https://karozieminski.substack.com/p/chatgpt-skill-synthesize-usability-session-evidence) · Synthesize usability test notes in ChatGPT Work into traceable findings. Separate unaided from assisted attempts and flag evidence limits for retesting.
+
+#### Hand work to engineering
+
+- [Specify the Behavior Behind the Screens](https://karozieminski.substack.com/p/chatgpt-skill-design-to-development-handoff-spec) · Turn approved screens into an engineering handoff in ChatGPT Work, with interaction contracts, recovery behavior and testable acceptance cases.
+- [Document Changes to Shared Components](https://karozieminski.substack.com/p/chatgpt-skill-design-system-component-release-notes) · Compare component revisions in ChatGPT Work and write release notes covering compatibility, migration steps and checks for affected consumers.
+- [Prioritize Unresolved UX Problems](https://karozieminski.substack.com/p/chatgpt-skill-prioritize-ux-debt-with-evidence) · Build a UX debt register in ChatGPT Work with sourced user impact, ranked next actions, closure checks and triggers for revisiting unresolved issues.
+
+#### Communicate decisions and impact
+
+- [Build a Deck for a Design Decision](https://karozieminski.substack.com/p/chatgpt-skill-design-decision-review-deck) · In ChatGPT Work, build a design decision deck with comparable options, annotated evidence, a recommendation, its main risk and an explicit reviewer ask.
+- [Track Stakeholder Feedback and Disagreements](https://karozieminski.substack.com/p/chatgpt-skill-track-stakeholder-feedback) · Merge stakeholder comments in ChatGPT Work into a source-linked feedback log that preserves competing requests, recorded decisions and proposed follow-ups.
+- [Challenge a Design Request with Evidence](https://karozieminski.substack.com/p/chatgpt-skill-challenge-design-request-with-evidence) · Draft a response in ChatGPT Work that tests a design request against evidence, explains its limits and offers a viable alternative and decision.
+- [Measure What Changed After Launch](https://karozieminski.substack.com/p/chatgpt-skill-measure-post-launch-design-impact) · Create a post-launch impact readout in ChatGPT Work with comparable baselines, denominators, guardrails and limits on attributing a change to design.
+- [Build a Portfolio Case from Your Decisions](https://karozieminski.substack.com/p/chatgpt-skill-write-product-design-portfolio-case-study) · Shape project evidence into a portfolio case study in ChatGPT Work, showing your decisions, collaborator credit and outcomes the evidence can support.
+
 ## Design prompts
 
 Newsletter hero designs and replication prompts from [Product with Attitude's Design Resources](https://productwithattitude.com/design-resources). Downloads require a Premium Member code.
